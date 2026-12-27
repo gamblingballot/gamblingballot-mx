@@ -2,7 +2,7 @@
 
 56 casinos online y casas de apuestas con página web autorizada por la Segob en México, valorados por jugadores. Sin afiliación. Solo mayores de 18 años.
 
-**[Página web](https://rankup-webdev.github.io/gamblingballot-mx/)** · **[Abrir la app](https://gamblingballot-mx.pages.dev/)** · **[Telegram: @GamblingBallotBot](https://t.me/GamblingBallotBot?startapp)** · [Dirección General de Juegos y Sorteos (DGJS), Secretaría de Gobernación](https://juegosysorteos.segob.gob.mx/salas-de-sorteos-de-numeros-y-centros-de-apuestas-remotas)
+**[Página web](https://rankup-webdev.github.io/gamblingballot-mx/)** · **[Abrir la app](https://gamblingballot-mx.pages.dev/?src=readme)** · **[Telegram: @GamblingBallotBot](https://t.me/GamblingBallotBot?startapp=readme)** · [Dirección General de Juegos y Sorteos (DGJS), Secretaría de Gobernación](https://juegosysorteos.segob.gob.mx/salas-de-sorteos-de-numeros-y-centros-de-apuestas-remotas)
 
 > El juego es ocio de pago y a la larga gana el operador. Fija antes un límite, no intentes recuperar pérdidas y no pidas dinero para jugar. Solo mayores de 18 años. Si el juego deja de ser divertido, hay ayuda gratuita y confidencial: [Línea de la Vida (CONASAMA)](https://www.gob.mx/lineadelavida) (800 911 2000)
 
@@ -50,7 +50,7 @@ No. El orden depende solo de los votos y el proyecto no tiene acuerdos de afilia
 
 ### ¿Se guardan mis datos de Telegram?
 
-No. Con cada voto guardamos un código creado a partir de tu ID de Telegram. No guardamos el propio ID, tu nombre ni tu dirección IP.
+No. Con cada voto o petición de marca guardamos un código creado a partir de tu ID de Telegram. No guardamos el propio ID, tu nombre ni tu dirección IP.
 
 ## El mismo proyecto en otros países
 
