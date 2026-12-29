@@ -2,7 +2,7 @@
 
 56 casinos online y casas de apuestas con página web autorizada por la Segob en México, valorados por jugadores. Sin afiliación. Solo mayores de 18 años.
 
-**[Página web](https://rankup-webdev.github.io/gamblingballot-mx/)** · **[Abrir la app](https://gamblingballot-mx.pages.dev/?src=readme)** · **[Telegram: @GamblingBallotBot](https://t.me/GamblingBallotBot?startapp=readme)** · [Dirección General de Juegos y Sorteos (DGJS), Secretaría de Gobernación](https://juegosysorteos.segob.gob.mx/salas-de-sorteos-de-numeros-y-centros-de-apuestas-remotas)
+**[Página web](https://gamblingballot.github.io/gamblingballot-mx/)** · **[Abrir la app](https://gamblingballot-mx.pages.dev/?src=readme)** · **[Telegram: @GamblingBallotBot](https://t.me/GamblingBallotBot?startapp=readme)** · [Dirección General de Juegos y Sorteos (DGJS), Secretaría de Gobernación](https://juegosysorteos.segob.gob.mx/salas-de-sorteos-de-numeros-y-centros-de-apuestas-remotas)
 
 > El juego es ocio de pago y a la larga gana el operador. Fija antes un límite, no intentes recuperar pérdidas y no pidas dinero para jugar. Solo mayores de 18 años. Si el juego deja de ser divertido, hay ayuda gratuita y confidencial: [Línea de la Vida (CONASAMA)](https://www.gob.mx/lineadelavida) (800 911 2000)
 
@@ -60,15 +60,15 @@ No. Con cada voto o petición de marca guardamos un código creado a partir de t
 
 ## El mismo proyecto en otros países
 
-- [Licensed betting sites and online casinos in Great Britain](https://github.com/rankup-webdev/gamblingballot-gb) · [Página web](https://rankup-webdev.github.io/gamblingballot-gb/)
-- [Casinos y casas de apuestas con licencia en España](https://github.com/rankup-webdev/gamblingballot-es) · [Página web](https://rankup-webdev.github.io/gamblingballot-es/)
-- [Regulated online casinos and sportsbooks in Ontario](https://github.com/rankup-webdev/gamblingballot-ca-on) · [Página web](https://rankup-webdev.github.io/gamblingballot-ca-on/)
-- [Licensed betting sites and online casinos in Nigeria](https://github.com/rankup-webdev/gamblingballot-ng) · [Página web](https://rankup-webdev.github.io/gamblingballot-ng/)
-- [Licensed betting sites and online casinos in Ghana](https://github.com/rankup-webdev/gamblingballot-gh) · [Página web](https://rankup-webdev.github.io/gamblingballot-gh/)
-- [Casas de apuestas y casinos online autorizados en Colombia](https://github.com/rankup-webdev/gamblingballot-co) · [Página web](https://rankup-webdev.github.io/gamblingballot-co/)
-- [Casas de apuestas y casinos online autorizados en Perú](https://github.com/rankup-webdev/gamblingballot-pe) · [Página web](https://rankup-webdev.github.io/gamblingballot-pe/)
-- [Licensed online betting sites in South Africa](https://github.com/rankup-webdev/gamblingballot-za) · [Página web](https://rankup-webdev.github.io/gamblingballot-za/)
-- [PAGCOR-licensed online casinos and betting sites in the Philippines](https://github.com/rankup-webdev/gamblingballot-ph) · [Página web](https://rankup-webdev.github.io/gamblingballot-ph/)
+- [Licensed betting sites and online casinos in Great Britain](https://github.com/gamblingballot/gamblingballot-gb) · [Página web](https://gamblingballot.github.io/gamblingballot-gb/)
+- [Casinos y casas de apuestas con licencia en España](https://github.com/gamblingballot/gamblingballot-es) · [Página web](https://gamblingballot.github.io/gamblingballot-es/)
+- [Regulated online casinos and sportsbooks in Ontario](https://github.com/gamblingballot/gamblingballot-ca-on) · [Página web](https://gamblingballot.github.io/gamblingballot-ca-on/)
+- [Licensed betting sites and online casinos in Nigeria](https://github.com/gamblingballot/gamblingballot-ng) · [Página web](https://gamblingballot.github.io/gamblingballot-ng/)
+- [Licensed betting sites and online casinos in Ghana](https://github.com/gamblingballot/gamblingballot-gh) · [Página web](https://gamblingballot.github.io/gamblingballot-gh/)
+- [Casas de apuestas y casinos online autorizados en Colombia](https://github.com/gamblingballot/gamblingballot-co) · [Página web](https://gamblingballot.github.io/gamblingballot-co/)
+- [Casas de apuestas y casinos online autorizados en Perú](https://github.com/gamblingballot/gamblingballot-pe) · [Página web](https://gamblingballot.github.io/gamblingballot-pe/)
+- [Licensed online betting sites in South Africa](https://github.com/gamblingballot/gamblingballot-za) · [Página web](https://gamblingballot.github.io/gamblingballot-za/)
+- [PAGCOR-licensed online casinos and betting sites in the Philippines](https://github.com/gamblingballot/gamblingballot-ph) · [Página web](https://gamblingballot.github.io/gamblingballot-ph/)
 
 ---
 
