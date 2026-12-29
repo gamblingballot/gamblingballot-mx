@@ -26,6 +26,12 @@ El reglamento mexicano pone condiciones a la publicidad de juegos con apuestas, 
 
 La Línea de la Vida, 800 911 2000, ofrece orientación gratuita sobre salud mental y adicciones. No hemos encontrado un registro nacional de autoexclusión, por lo que tendrás que pedir el bloqueo de tu cuenta a cada operador.
 
+## 56 marcas con licencia en el registro
+
+10bet · 247bet · AFUN · Apuesta24 · ApuestaMX · BBRWIN · BetBoom · Betcris · Betmaster · Betmexico · BetMySport · Betroia · Betsson · BetVIP · Betway · bwin · Caliente · Calupoh · CampoBet · CapriCasino · CMillonario · Codere · Draftea · Duelazo · EstadioGana · Foliatti Casino · Fun88 · InstaBet · Jackpot City · JetBet · Jubilee · JugaBet · Las Vegas en Vivo · Lasbet · Lottoland · MexPlay · MiCasino · Mustang Money · Novibet · Pickwin · Playbros · PlayCity · Playdoit · PlayUZU · Rushbet · Sportium · Stadiobet · Strendus · Team México · VERSUS · Vivento · Winner · Winpot · WPT Global · Wyn Casino · Yo Apuesto
+
+Fuente: Dirección General de Juegos y Sorteos (DGJS), Secretaría de Gobernación, consultada el 27 de diciembre de 2026. El orden es alfabético y estar en la lista no es una recomendación.
+
 ## Cómo funciona la valoración de los jugadores
 
 La app reparte las marcas como una baraja y hace una sola pregunta sobre cada una: ¿la recomendarías? Desliza a la derecha para decir que sí, a la izquierda para decir que no y hacia abajo si nunca has jugado ahí. Las marcas que no conoces no cuentan, así que nadie tiene que adivinar. La página web muestra los diez primeros puestos en este momento, leídos directamente de la app.
